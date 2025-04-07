@@ -33,6 +33,7 @@ cp -r ~/workspace/raspberry_soft/app/data/certificates/ app/
 ```
 6. Run the installation script: Run the installation script with sudo privilage:
 ```bash
+cd ..
 chmod +x install.sh 
 sudo ./install.sh
 ```
