@@ -29,7 +29,7 @@ vim .env
 > Replace the `IOT_ENDPOINT` with your _`IoT Core endpoint`_ which you can find in [Domain Configurations](https://us-east-1.console.aws.amazon.com/iot/home?region=us-east-1#/domain-configuration-hub).
 5. Copy certificates from `raspberry_soft` to this application
 ```bash
-cp -r ~/workspace/raspberry_soft/app/data/certificates/ app/
+cp -r /home/raspberry/workspace/raspberry_soft/app/data/certificates/ /home/raspberry/workspace/ssm_status_controller/app/
 ```
 6. Run the installation script: Run the installation script with sudo privilage:
 ```bash
