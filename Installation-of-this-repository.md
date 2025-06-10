@@ -25,6 +25,11 @@ cd ssm_status_controller/app/
 cp env_template .env
 vim .env
 ```
+OR
+
+```bash
+echo "IOT_ENDPOINT=dqfhk" > .env
+```
 > [!IMPORTANT]  
 > Replace the `IOT_ENDPOINT` with your _`IoT Core endpoint`_ which you can find in [Domain Configurations](https://us-east-1.console.aws.amazon.com/iot/home?region=us-east-1#/domain-configuration-hub).
 5. Copy certificates from `raspberry_soft` to this application
