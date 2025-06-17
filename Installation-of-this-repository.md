@@ -42,3 +42,7 @@ cd ssm_status_controller/
 chmod +x install.sh 
 sudo ./install.sh
 ```
+7. Disable the amazon agent so it won't restart on boot.
+```bash
+sudo systemctl disable amazon-ssm-agent.service
+```
