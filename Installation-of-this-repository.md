@@ -38,7 +38,7 @@ cp -r /home/raspberry/workspace/raspberry_soft/app/data/certificates/ /home/rasp
 ```
 6. Run the installation script: Run the installation script with sudo privilage:
 ```bash
-cd ssm_status_controller/
+cd /home/raspberry/workspace/ssm_status_controller/
 chmod +x install.sh 
 sudo ./install.sh
 ```
