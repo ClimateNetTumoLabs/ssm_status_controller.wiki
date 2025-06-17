@@ -44,5 +44,6 @@ sudo ./install.sh
 ```
 7. Disable the amazon agent so it won't restart on boot.
 ```bash
+sudo systemctl stop amazon-ssm-agent.service
 sudo systemctl disable amazon-ssm-agent.service
 ```
