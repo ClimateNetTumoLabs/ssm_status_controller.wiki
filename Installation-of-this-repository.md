@@ -10,7 +10,7 @@ A simple MQTT-based controller to remotely start and stop the AWS Systems Manage
 ## Installation
 1. Open the terminal of your raspberry and navigate to workspace.
 ```bash
-cd workspace
+cd ~/workspace
 ```
 2. Clone the repository
 ```bash
